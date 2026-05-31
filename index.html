@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabla de Registros</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Registro de estudiantes</h1>
+        <div class="formulario">
+            <label>Nombre
+                <input type="text" id="nombre" placeholder="Ingrese el nombre">
+            </label>
+            <br>
+            <label>Cuenta
+                <input type="text" id="cuentas" placeholder="Ingrese la cuenta">
+            </label>
+            <br>
+            <label>Carrera:
+                <input type="text" id="carrera" placeholder="Ingrese la carrera">
+            </label>
+        </div>
+            <button id="btnAgregar">Registrar</button>
+
+        </div>
+        <h2>Listado de Estudiantes</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>No.</th>
+                    <th>Nombre</th>
+                    <th>Cuenta</th>
+                    <th>Carrera</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="tablaEstudiantes">
+                <!-- Aquí se agregarán los registros dinámicamente -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>
